@@ -106,5 +106,4 @@ Check them out(not much to see, honestly😭):
 [Slithering Scripts](https://github.com/Rihaan1344/slithering-scripts), 
 and [Python](https://github.com/Rihaan1344/python)
 
-
-
+Curious about how I got here? Read about it [here](ABOUTME.md)
