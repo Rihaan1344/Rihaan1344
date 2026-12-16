@@ -47,7 +47,7 @@ I now pursue it as a passion project.
 
 [Read about it and check it out :)](https://github.com/Rihaan1344/www)
 
-#### 3) [AIYAS26 - An NUS Experience:](https://github.com/Rihaan1344/AIYA-S26)
+#### 3) AIYAS26 - An NUS Experience:
 
 I attended the AI for Young Achievers programme at the National University of Singapore via Corporate Gurukul.
 
