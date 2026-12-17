@@ -51,6 +51,8 @@ I now pursue it as a passion project.
 
 I attended the AI for Young Achievers programme at the National University of Singapore via Corporate Gurukul.
 
+![Me at NUS](nus.jpeg)
+
 The programme gave me experience working in a team on an applied ML problem, with particular emphasis on exploratory data analysis, model development, and interpreting model outputs.
 
 Our final project was to perform EDA, make models, and interpret their
