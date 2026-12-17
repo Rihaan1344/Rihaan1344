@@ -1,4 +1,4 @@
-# Intergalactic Salutations 👋
+# Hi! 👋
 
 I'm Rihaan, a 9th grade student from India.
 
