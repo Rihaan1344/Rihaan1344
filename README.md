@@ -1,4 +1,4 @@
-# Greetings, Traveller 👋
+# Hello 👋
 
 I'm Rihaan, a 9th grade student from India.
 
