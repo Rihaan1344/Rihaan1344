@@ -2,11 +2,7 @@
 
 I'm Rihaan, a 9th grade student from India.
 
-I like AI. Not LLMs and prompt engineering, no, I like the 
-math behind it, and I like making it on my own.
-
-I could go on about how I got into programming, but here's what
-you're looking for.
+I like AI and Machine Learning, although I've touched other fields(like game dev) as well.
 
 ## What Am I Interested In?
 - Machine Learning and Deep Learning
